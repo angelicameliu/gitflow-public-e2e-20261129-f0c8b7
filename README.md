@@ -14,5 +14,5 @@ GitFlow public access test for the original Markdown documentation
 
 ## 最近发布
 
-- [Markdown 文档发布验收清单](https://github.com/angelicameliu/gitflow-public-e2e-20261129-f0c8b7/blob/main/Markdown%20%E6%96%87%E6%A1%A3%E5%8F%91%E5%B8%83%E9%AA%8C%E6%94%B6%E6%B8%85%E5%8D%95.md) · 未分类 <!-- gitflow:article:906b070f08c0729cf7a1f964d026d844c867a020b1a94f0f951ae658fd8db12a -->
+- [GitHub 发布前匿名访问验收](https://github.com/angelicameliu/gitflow-public-e2e-20261129-f0c8b7/blob/main/GitHub-publication-preflight-check.md) · 未分类 <!-- gitflow:article:51737e328fa95bcef586708d57c585fdf2d48c7eab5a6a45c6a2a62bec7ccb54 -->
 <!-- gitflow:articles:end -->
